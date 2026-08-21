@@ -74,6 +74,7 @@ Found parameter string in JPEG
 1. **使用在线工具：**
    - https://exifdata.com/
    - https://www.metadata2go.com/
+   - https://metadataremover.ai/metadata-viewer — 浏览器本地查看 EXIF/IPTC/XMP；取证用途请用 ExifTool 复核
    
 2. **使用桌面软件：**
    - ExifTool (命令行)
